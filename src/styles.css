@@ -91,3 +91,19 @@ dialog{width:min(1200px,calc(100vw - 32px));max-height:94svh;background:#090D14;
 /* 播放入口始终保留，外链播放器报错时仍可打开原视频。 */
 .bili-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:18px}.bili-status:empty{display:none}
 @media(max-width:680px){.bili-actions .button{width:100%;text-align:center}}
+
+/* 手机端栏目直接显示，避免只能通过折叠菜单离开动画首屏。 */
+@media(max-width:760px){
+ .site-header{height:auto;min-height:112px;display:flex;flex-wrap:wrap;padding-block:12px;gap:8px;z-index:100}
+ .menu-toggle{display:none!important}
+ .site-header #site-nav,.site-header #site-nav.open{display:flex!important;position:static;flex-direction:row;flex-wrap:nowrap;width:100%;height:auto;padding:0;gap:0;background:#090D14;border:0;overflow-x:auto;align-items:center}
+ .site-header #site-nav a{flex:1;justify-content:center;padding:12px 7px;min-height:44px;font-size:12px;white-space:nowrap}
+ .site-header #site-nav a span{display:none}
+ .hero{min-height:calc(100svh - 112px)}
+ .hero-visual,.hero-shade{pointer-events:none}
+ .hero-visual{transform:none;inset:0}
+ .hero-content{padding-block:45px 100px}
+ .hero h1{font-size:clamp(36px,10vw,54px)}
+ .hero-description{display:none}
+ .hero-actions{gap:10px}
+}

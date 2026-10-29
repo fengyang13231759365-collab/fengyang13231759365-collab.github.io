@@ -5,7 +5,7 @@
     const toggle=hero.querySelector?.('[data-hero-toggle]'),notice=hero.querySelector?.('[data-hero-status]');
     let visible=true,loaded=false,disposed=false,manualPaused=false,manualAllowed=false,retries=0,lastTime=0,stillTicks=0,pending=false;
     video.loop=true;video.muted=true;video.autoplay=true;video.playsInline=true;
-    const autoRestricted=()=>reduced.matches||env.navigator?.connection?.saveData;
+    const autoRestricted=()=>reduced.matches||env.navigator?.connection?.saveData||env.matchMedia?.('(max-width:760px)').matches||env.matchMedia?.('(pointer: coarse)').matches;
     const allowed=()=>!disposed&&visible&&!doc.hidden&&!manualPaused&&(!autoRestricted()||manualAllowed);
     const state=(name,message='')=>{
       if(disposed)return;
