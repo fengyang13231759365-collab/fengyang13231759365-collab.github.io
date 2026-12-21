@@ -2056,6 +2056,36 @@ window.PORTFOLIO_DATA = {
       "tools": [],
       "images": [
         {
+          "src": "assets/works/animation/process/watch-01-01.webp",
+          "alt": "白底三视图 · 魈 青绿毛绒公仔",
+          "caption": "白底三视图 · 魈 青绿毛绒公仔"
+        },
+        {
+          "src": "assets/works/animation/process/watch-01-02.webp",
+          "alt": "白底三视图 · 魈 新中式常服",
+          "caption": "白底三视图 · 魈 新中式常服"
+        },
+        {
+          "src": "assets/works/animation/process/watch-01-03.webp",
+          "alt": "白底三视图 · 魈 青鸟装贴纸版",
+          "caption": "白底三视图 · 魈 青鸟装贴纸版"
+        },
+        {
+          "src": "assets/works/animation/process/watch-01-04.webp",
+          "alt": "白底三视图 · 团雀 青色圆鸟",
+          "caption": "白底三视图 · 团雀 青色圆鸟"
+        },
+        {
+          "src": "assets/works/animation/process/watch-03-01.webp",
+          "alt": "玩偶特写 · 魈 毛绒公仔单体",
+          "caption": "玩偶特写 · 魈 毛绒公仔单体"
+        },
+        {
+          "src": "assets/works/animation/process/watch-05-04.webp",
+          "alt": "分层预览 · 娃娃转身 23秒30",
+          "caption": "分层预览 · 娃娃转身 23秒30"
+        },
+        {
           "src": "assets/works/animation/animation-xiaomi-watch0.webp",
           "alt": "小米手表 · 画面 1"
         },
@@ -2072,9 +2102,26 @@ window.PORTFOLIO_DATA = {
       "aspectRatio": "2056:720",
       "duration": "00:35",
       "credits": [],
-      "process": [],
+      "process": [
+        {
+          "title": "角色三视图",
+          "description": "对照魈的毛绒公仔、常服与贴纸造型，以及团雀的轮廓与配色。"
+        },
+        {
+          "title": "玩偶转身",
+          "description": "从单体特写到转身关键帧，观察公仔的发束、服饰与侧面轮廓。"
+        }
+      ],
       "outcome": "超宽屏产品动画",
-      "placeholder": false
+      "placeholder": false,
+      "layerClips": [
+        {
+          "title": "主体",
+          "src": "assets/works/animation/process/watch-05-01.mp4",
+          "poster": "assets/works/animation/process/watch-05-01.webp"
+        }
+      ],
+      "processNote": "三维分层预览根据成片重建，模型与运镜为近似还原。"
     },
     {
       "id": "animation-christmas",
@@ -2093,6 +2140,91 @@ window.PORTFOLIO_DATA = {
       "tools": [],
       "images": [
         {
+          "src": "assets/works/animation/process/christmas-01-01.webp",
+          "alt": "白底三视图 · 长耳怪兽 棕色搪胶",
+          "caption": "白底三视图 · 长耳怪兽 棕色搪胶"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-01-02.webp",
+          "alt": "白底三视图 · 长耳怪兽 透视夜光",
+          "caption": "白底三视图 · 长耳怪兽 透视夜光"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-01-03.webp",
+          "alt": "白底三视图 · 发条娃娃 坐姿",
+          "caption": "白底三视图 · 发条娃娃 坐姿"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-01-04.webp",
+          "alt": "白底三视图 · 连体哭脸双子",
+          "caption": "白底三视图 · 连体哭脸双子"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-01-05.webp",
+          "alt": "白底三视图 · 南瓜玩偶 亮灯",
+          "caption": "白底三视图 · 南瓜玩偶 亮灯"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-01-06.webp",
+          "alt": "白底三视图 · 南瓜玩偶 露脸",
+          "caption": "白底三视图 · 南瓜玩偶 露脸"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-02-01.webp",
+          "alt": "场景 · 魔法工坊 暖光",
+          "caption": "场景 · 魔法工坊 暖光"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-02-02.webp",
+          "alt": "场景 · 魔法工坊 夜光",
+          "caption": "场景 · 魔法工坊 夜光"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-02-03.webp",
+          "alt": "场景 · 发条娃娃 钟表木桌",
+          "caption": "场景 · 发条娃娃 钟表木桌"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-02-04.webp",
+          "alt": "场景 · 扭转长廊 聚光",
+          "caption": "场景 · 扭转长廊 聚光"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-02-05.webp",
+          "alt": "场景 · 楼梯口 低机位",
+          "caption": "场景 · 楼梯口 低机位"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-03-01.webp",
+          "alt": "玩偶特写 · 长耳怪兽 棕色搪胶",
+          "caption": "玩偶特写 · 长耳怪兽 棕色搪胶"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-03-02.webp",
+          "alt": "玩偶特写 · 长耳怪兽 透视夜光",
+          "caption": "玩偶特写 · 长耳怪兽 透视夜光"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-03-03.webp",
+          "alt": "玩偶特写 · 发条娃娃 坐姿",
+          "caption": "玩偶特写 · 发条娃娃 坐姿"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-03-04.webp",
+          "alt": "玩偶特写 · 连体哭脸双子",
+          "caption": "玩偶特写 · 连体哭脸双子"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-03-05.webp",
+          "alt": "玩偶特写 · 南瓜玩偶 亮灯",
+          "caption": "玩偶特写 · 南瓜玩偶 亮灯"
+        },
+        {
+          "src": "assets/works/animation/process/christmas-03-06.webp",
+          "alt": "玩偶特写 · 南瓜玩偶 露脸",
+          "caption": "玩偶特写 · 南瓜玩偶 露脸"
+        },
+        {
           "src": "assets/works/animation/animation-christmas0.webp",
           "alt": "圣诞节 · 画面 1"
         },
@@ -2109,9 +2241,36 @@ window.PORTFOLIO_DATA = {
       "aspectRatio": "9:16",
       "duration": "00:15",
       "credits": [],
-      "process": [],
+      "process": [
+        {
+          "title": "玩偶造型",
+          "description": "对照长耳怪兽、发条娃娃、双子与南瓜玩偶的三视图和单体特写。"
+        },
+        {
+          "title": "场景与运镜",
+          "description": "沿书桌、扭转长廊和楼梯口切换视角，对照灰模背景与玩偶动作。"
+        }
+      ],
       "outcome": "竖屏角色动画",
-      "placeholder": false
+      "placeholder": false,
+      "layerClips": [
+        {
+          "title": "主体",
+          "src": "assets/works/animation/process/christmas-05-01.mp4",
+          "poster": "assets/works/animation/process/christmas-05-01.webp"
+        },
+        {
+          "title": "背景",
+          "src": "assets/works/animation/process/christmas-05-02.mp4",
+          "poster": "assets/works/animation/process/christmas-05-02.webp"
+        },
+        {
+          "title": "整体",
+          "src": "assets/works/animation/process/christmas-05-03.mp4",
+          "poster": "assets/works/animation/process/christmas-05-03.webp"
+        }
+      ],
+      "processNote": "三维分层预览根据成片重建，模型与运镜为近似还原。"
     }
   ]
 };
