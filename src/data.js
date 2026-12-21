@@ -143,6 +143,11 @@ window.PORTFOLIO_DATA = {
         "id": "creative-film",
         "name": "创意短片",
         "nameEn": "Creative Film"
+      },
+      {
+        "id": "animation",
+        "name": "动画",
+        "nameEn": "Animation"
       }
     ],
     "app": [
@@ -2032,6 +2037,80 @@ window.PORTFOLIO_DATA = {
       "credits": [],
       "process": [],
       "outcome": "包含7张完整设计版面。",
+      "placeholder": false
+    },
+    {
+      "id": "animation-xiaomi-watch",
+      "slug": "animation-xiaomi-watch",
+      "title": "小米手表",
+      "titleEn": "Xiaomi Watch",
+      "type": "video",
+      "category": "animation",
+      "tags": [],
+      "cover": "assets/works/animation/animation-xiaomi-watch2.webp",
+      "poster": "assets/works/animation/animation-xiaomi-watch2.webp",
+      "year": "",
+      "featured": false,
+      "description": "从暖光中的室内剪影开始，镜头掠过表带纹样与表盘，最后展开联名礼盒全貌。",
+      "role": "",
+      "tools": [],
+      "images": [
+        {
+          "src": "assets/works/animation/animation-xiaomi-watch0.webp",
+          "alt": "小米手表 · 画面 1"
+        },
+        {
+          "src": "assets/works/animation/animation-xiaomi-watch1.webp",
+          "alt": "小米手表 · 画面 2"
+        },
+        {
+          "src": "assets/works/animation/animation-xiaomi-watch2.webp",
+          "alt": "小米手表 · 画面 3"
+        }
+      ],
+      "videoSrc": "assets/works/animation/animation-xiaomi-watch.mp4",
+      "aspectRatio": "2056:720",
+      "duration": "00:35",
+      "credits": [],
+      "process": [],
+      "outcome": "超宽屏产品动画",
+      "placeholder": false
+    },
+    {
+      "id": "animation-christmas",
+      "slug": "animation-christmas",
+      "title": "圣诞节",
+      "titleEn": "Christmas",
+      "type": "video",
+      "category": "animation",
+      "tags": [],
+      "cover": "assets/works/animation/animation-christmas0.webp",
+      "poster": "assets/works/animation/animation-christmas0.webp",
+      "year": "",
+      "featured": false,
+      "description": "玩偶在烛光与暗影之间轮番登场，镜头从桌面切换到楼梯间。",
+      "role": "",
+      "tools": [],
+      "images": [
+        {
+          "src": "assets/works/animation/animation-christmas0.webp",
+          "alt": "圣诞节 · 画面 1"
+        },
+        {
+          "src": "assets/works/animation/animation-christmas1.webp",
+          "alt": "圣诞节 · 画面 2"
+        },
+        {
+          "src": "assets/works/animation/animation-christmas2.webp",
+          "alt": "圣诞节 · 画面 3"
+        }
+      ],
+      "videoSrc": "assets/works/animation/animation-christmas.mp4",
+      "aspectRatio": "9:16",
+      "duration": "00:15",
+      "credits": [],
+      "process": [],
+      "outcome": "竖屏角色动画",
       "placeholder": false
     }
   ]
