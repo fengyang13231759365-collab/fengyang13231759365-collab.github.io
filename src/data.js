@@ -2380,6 +2380,263 @@ window.PORTFOLIO_DATA = {
         }
       ],
       "processNote": "三维分层预览根据成片重建，模型与运镜为近似还原。"
+    },
+    {
+      "id": "pop-christmas-2",
+      "slug": "pop-christmas-2",
+      "title": "泡泡玛特圣诞节2",
+      "titleEn": "POP MART · Christmas II",
+      "type": "video",
+      "category": "animation",
+      "tags": [],
+      "year": "",
+      "featured": false,
+      "description": "从月光阁楼到蓝光舞台，玩偶们在时钟、镜子和奇物柜之间轮番登场。",
+      "role": "",
+      "tools": [],
+      "credits": [],
+      "images": [
+        {
+          "src": "assets/works/pop-christmas-2/1.webp",
+          "alt": "白底三视图 · 长耳怪兽 棕色搪胶",
+          "caption": "白底三视图 · 长耳怪兽 棕色搪胶"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/2.webp",
+          "alt": "白底三视图 · 长耳怪兽 透视夜光",
+          "caption": "白底三视图 · 长耳怪兽 透视夜光"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/3.webp",
+          "alt": "白底三视图 · 发条娃娃 破壳红心版",
+          "caption": "白底三视图 · 发条娃娃 破壳红心版"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/4.webp",
+          "alt": "白底三视图 · 连体哭脸双子",
+          "caption": "白底三视图 · 连体哭脸双子"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/5.webp",
+          "alt": "白底三视图 · 时钟娃娃",
+          "caption": "白底三视图 · 时钟娃娃"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/6.webp",
+          "alt": "白底三视图 · 背带裤男孩",
+          "caption": "白底三视图 · 背带裤男孩"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/7.webp",
+          "alt": "白底三视图 · 红裙花头舞伴",
+          "caption": "白底三视图 · 红裙花头舞伴"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/8.webp",
+          "alt": "白底三视图 · 星月药瓶精灵",
+          "caption": "白底三视图 · 星月药瓶精灵"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/9.webp",
+          "alt": "白底三视图 · 日月小丑 戴面具",
+          "caption": "白底三视图 · 日月小丑 戴面具"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/10.webp",
+          "alt": "白底三视图 · 日月小丑 摘面具",
+          "caption": "白底三视图 · 日月小丑 摘面具"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/11.webp",
+          "alt": "白底三视图 · 鼠头套娃娃",
+          "caption": "白底三视图 · 鼠头套娃娃"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/12.webp",
+          "alt": "白底三视图 · 镜中烛台男孩",
+          "caption": "白底三视图 · 镜中烛台男孩"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/13.webp",
+          "alt": "白底三视图 · 长耳怪兽 双色透明切面",
+          "caption": "白底三视图 · 长耳怪兽 双色透明切面"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/14.webp",
+          "alt": "白底三视图 · 长耳怪兽 灵体拆分",
+          "caption": "白底三视图 · 长耳怪兽 灵体拆分"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/15.webp",
+          "alt": "玩偶特写 · 长耳怪兽 棕色搪胶 单体",
+          "caption": "玩偶特写 · 长耳怪兽 棕色搪胶 单体"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/16.webp",
+          "alt": "玩偶特写 · 长耳怪兽 透视夜光 单体",
+          "caption": "玩偶特写 · 长耳怪兽 透视夜光 单体"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/17.webp",
+          "alt": "玩偶特写 · 发条娃娃 后脑破壳特写",
+          "caption": "玩偶特写 · 发条娃娃 后脑破壳特写"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/18.webp",
+          "alt": "玩偶特写 · 连体哭脸双子 单体",
+          "caption": "玩偶特写 · 连体哭脸双子 单体"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/19.webp",
+          "alt": "玩偶特写 · 时钟娃娃 睁眼指向柜墙",
+          "caption": "玩偶特写 · 时钟娃娃 睁眼指向柜墙"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/20.webp",
+          "alt": "场景 · 月光阁楼",
+          "caption": "场景 · 月光阁楼"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/21.webp",
+          "alt": "场景 · 蓝光舞台",
+          "caption": "场景 · 蓝光舞台"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/22.webp",
+          "alt": "场景 · 双灯八字轨道",
+          "caption": "场景 · 双灯八字轨道"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/23.webp",
+          "alt": "场景 · 针插落地镜房间",
+          "caption": "场景 · 针插落地镜房间"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/24.webp",
+          "alt": "场景 · 星月炼金橱窗",
+          "caption": "场景 · 星月炼金橱窗"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/25.webp",
+          "alt": "场景 · 纸牌高空钢丝",
+          "caption": "场景 · 纸牌高空钢丝"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/26.webp",
+          "alt": "场景 · 木楼梯与旧玩具",
+          "caption": "场景 · 木楼梯与旧玩具"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/27.webp",
+          "alt": "场景 · 魔法工坊横版",
+          "caption": "场景 · 魔法工坊横版"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/28.webp",
+          "alt": "场景 · 烛台椭圆镜与工坊",
+          "caption": "场景 · 烛台椭圆镜与工坊"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/29.webp",
+          "alt": "场景 · 奇物柜全景",
+          "caption": "场景 · 奇物柜全景"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/30.webp",
+          "alt": "物品资产 · 落地穿衣镜",
+          "caption": "物品资产 · 落地穿衣镜"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/31.webp",
+          "alt": "物品资产 · 红色针插与双针",
+          "caption": "物品资产 · 红色针插与双针"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/32.webp",
+          "alt": "物品资产 · 日月面具",
+          "caption": "物品资产 · 日月面具"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/33.webp",
+          "alt": "物品资产 · 雕花椭圆古镜",
+          "caption": "物品资产 · 雕花椭圆古镜"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/34.webp",
+          "alt": "物品资产 · 南瓜灯开合",
+          "caption": "物品资产 · 南瓜灯开合"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/35.webp",
+          "alt": "物品资产 · 坩埚和魔法书",
+          "caption": "物品资产 · 坩埚和魔法书"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/36.webp",
+          "alt": "物品资产 · 幽灵布与糖罐",
+          "caption": "物品资产 · 幽灵布与糖罐"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/37.webp",
+          "alt": "物品资产 · 旧熊和漏棉兔",
+          "caption": "物品资产 · 旧熊和漏棉兔"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/38.webp",
+          "alt": "物品资产 · 中央标本钟罩",
+          "caption": "物品资产 · 中央标本钟罩"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/39.webp",
+          "alt": "物品资产 · 阁楼舞台陈设",
+          "caption": "物品资产 · 阁楼舞台陈设"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/40.webp",
+          "alt": "物品资产 · 纸牌与飞行蝙蝠",
+          "caption": "物品资产 · 纸牌与飞行蝙蝠"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/41.webp",
+          "alt": "物品资产 · 八字轨道机关",
+          "caption": "物品资产 · 八字轨道机关"
+        }
+      ],
+      "layerClips": [
+        {
+          "src": "assets/works/pop-christmas-2/film1.mp4",
+          "poster": "assets/works/pop-christmas-2/film1.webp",
+          "title": "主体"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/film2.mp4",
+          "poster": "assets/works/pop-christmas-2/film2.webp",
+          "title": "背景"
+        },
+        {
+          "src": "assets/works/pop-christmas-2/film3.mp4",
+          "poster": "assets/works/pop-christmas-2/film3.webp",
+          "title": "整体"
+        }
+      ],
+      "videoSrc": "assets/works/pop-christmas-2/film0.mp4",
+      "poster": "assets/works/pop-christmas-2/film0.webp",
+      "cover": "assets/works/pop-christmas-2/film0.webp",
+      "duration": "01:08",
+      "aspectRatio": "16:9",
+      "processNote": "选择下方视频，分别查看角色动作、白模场景运镜与整体合成。",
+      "process": [
+        {
+          "title": "角色与玩偶",
+          "description": "14 张三视图与 5 张特写，展示玩偶的造型、表情和材质。"
+        },
+        {
+          "title": "场景与物品",
+          "description": "10 张场景图与 12 张物品图，展示舞台空间、日月面具和雕花古镜等细节。"
+        }
+      ],
+      "outcome": "横屏动画短片 · 1 分 08 秒",
+      "placeholder": false
     }
   ]
 };
