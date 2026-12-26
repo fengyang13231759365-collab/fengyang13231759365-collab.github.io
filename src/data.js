@@ -130,11 +130,6 @@ window.PORTFOLIO_DATA = {
         "nameEn": "Commercial"
       },
       {
-        "id": "interactive",
-        "name": "游戏 / 互动影游",
-        "nameEn": "Interactive"
-      },
-      {
         "id": "promotion",
         "name": "推广 / 种草视频",
         "nameEn": "Promotion"
