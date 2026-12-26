@@ -82,7 +82,7 @@
     return `<section id="film" class="player-section ${w.category==='creative-film'?'short-film':''}"><div class="player-frame bili-frame ${ratio<1?'portrait':''}" style="--video-ratio:${ratio}">${poster?image(poster,w.title):placeholder(w,0)}<a class="button primary bili-play" data-bili-external href="${E(bili.url)}" target="_blank" rel="noopener noreferrer">在B站观看 ▷</a></div><div class="bili-actions" aria-label="视频播放方式"><a class="button primary" data-bili-external href="${E(bili.url)}" target="_blank" rel="noopener noreferrer">打开B站原视频 ↗</a><button class="button secondary" data-bili="${E(bili.embed)}">尝试站内播放 ▷</button></div>${w.bilibiliPages?.length>1?`<nav class="bili-episodes" aria-label="选择分集">${w.bilibiliPages.map((ep,i)=>{const episode=C.bilibili(ep.bilibiliUrl || 'https://www.bilibili.com/video/'+bili.bvid+'/?p='+(i+1));return `<button data-episode="${i+1}" data-bvid="${bili.bvid}" data-episode-url="${E(episode?.url || '')}" aria-pressed="${episode?.url===bili.url}">${E(ep.title || '第'+(i+1)+'集')}</button>`;}).join('')}</nav>`:''}${w.playbackNote?`<p class="player-help" role="status">${E(w.playbackNote)}</p>`:''}<p class="player-help">推荐在B站观看完整视频。站内播放如出现黑屏或错误，请点击“打开B站原视频”；微信内无法打开时，可在系统浏览器中访问。</p><p class="player-help bili-status" role="status" aria-live="polite"></p></section>`;
   }
   function nativeVideoMarkup(w,videoSrc,poster,ratio,douyin) {
-    return `<section id="film" class="player-section ${w.category==='creative-film'?'short-film':''}" aria-label="作品视频"><div class="player-frame ${ratio<1?'portrait':''}" style="--video-ratio:${ratio}"><video class="project-video" controls playsinline preload="metadata" ${poster?`poster="${E(poster)}"`:''} src="${E(videoSrc)}" aria-label="${E(w.title)}">你的浏览器不支持此视频。</video></div>${w.playbackNote?`<p class="player-help">${E(w.playbackNote)}</p>`:''}<p class="player-help">${ratio<1?'竖屏视频 · 保留完整画幅':'横屏视频 · 保留完整画幅'} / 支持播放、暂停、进度、音量与全屏。</p>${douyin?`<div class="bili-actions"><a class="button secondary" href="${E(douyin.url)}" target="_blank" rel="noopener noreferrer">在抖音观看原视频 ↗</a></div>`:''}<p class="media-error" id="video-error" role="status" hidden>视频暂时无法播放，请稍后重试。<a href="${E(videoSrc)}" target="_blank" rel="noopener noreferrer">打开视频文件 ↗</a>${douyin?`<a href="${E(douyin.url)}" target="_blank" rel="noopener noreferrer">在抖音观看 ↗</a>`:''}</p></section>`;
+    return `<section id="film" class="player-section ${w.category==='creative-film'?'short-film':''}" aria-label="作品视频"><div class="player-frame ${ratio<1?'portrait':''}" style="--video-ratio:${ratio}"><video class="project-video" controls playsinline preload="metadata" ${poster?`poster="${E(poster)}"`:''} src="${E(videoSrc)}" aria-label="${E(w.title)}">你的浏览器不支持此视频。</video></div>${w.episodes?.length?'<nav class="bili-actions" aria-label="选择集数">'+w.episodes.map((ep,i)=>'<button class="button '+(i?'secondary':'primary')+'" aria-pressed="'+(!i)+'" data-episode="'+E(U(ep.src))+'" data-poster="'+E(U(ep.poster))+'">'+E(ep.title)+'</button>').join('')+'</nav>':''}${w.playbackNote?`<p class="player-help">${E(w.playbackNote)}</p>`:''}<p class="player-help">${ratio<1?'竖屏视频 · 保留完整画幅':'横屏视频 · 保留完整画幅'} / 支持播放、暂停、进度、音量与全屏。</p>${douyin?`<div class="bili-actions"><a class="button secondary" href="${E(douyin.url)}" target="_blank" rel="noopener noreferrer">在抖音观看原视频 ↗</a></div>`:''}<p class="media-error" id="video-error" role="status" hidden>视频暂时无法播放，请稍后重试。<a href="${E(videoSrc)}" target="_blank" rel="noopener noreferrer">打开视频文件 ↗</a>${douyin?`<a href="${E(douyin.url)}" target="_blank" rel="noopener noreferrer">在抖音观看 ↗</a>`:''}</p></section>`;
   }
   function galleryMarkup(w) {
     const images = (w.images || []).map(normalizeImage).filter(i => U(i.src));
@@ -188,6 +188,20 @@
     if(video)disposers.push(window.PortfolioHero.mount(video,hero,reduced));
     const player = main.querySelector('.project-video');
     if(player){
+      const choices=main.querySelectorAll('[data-episode]');
+      choices.forEach(button=>button.onclick=()=>{
+        choices.forEach(b=>{
+          b.classList.toggle('primary',b===button);
+          b.classList.toggle('secondary',b!==button);
+          b.setAttribute('aria-pressed',String(b===button));
+        });
+        const error=main.querySelector('#video-error');
+        error.hidden=true;
+        error.querySelector('a').href=button.dataset.episode;
+        player.poster=button.dataset.poster;
+        player.src=button.dataset.episode;
+        player.play().catch(()=>{});
+      });
       player.addEventListener('error',()=>document.getElementById('video-error').hidden=false);
       player.addEventListener('keydown',e=>{
         if(e.target!==player)return;

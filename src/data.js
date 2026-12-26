@@ -1114,6 +1114,115 @@ window.PORTFOLIO_DATA = {
       "placeholder": false
     },
     {
+      "id": "village-1981",
+      "slug": "village-1981",
+      "title": "穿越八一：村霸的发家日常",
+      "titleEn": "",
+      "type": "video",
+      "category": "ai-live-action",
+      "tags": [
+        "共3集"
+      ],
+      "year": "",
+      "featured": false,
+      "description": "穿越回1981年，男主转身娶了病弱的新娘。一场婚事牵动两个家庭，故事从深山村的土院展开。",
+      "role": "",
+      "tools": [],
+      "credits": [],
+      "images": [
+        {
+          "src": "assets/works/village-1981/1.webp",
+          "alt": "男主",
+          "caption": "男主"
+        },
+        {
+          "src": "assets/works/village-1981/2.webp",
+          "alt": "病弱新娘",
+          "caption": "病弱新娘"
+        },
+        {
+          "src": "assets/works/village-1981/3.webp",
+          "alt": "二叔",
+          "caption": "二叔"
+        },
+        {
+          "src": "assets/works/village-1981/4.webp",
+          "alt": "苏家父亲",
+          "caption": "苏家父亲"
+        },
+        {
+          "src": "assets/works/village-1981/5.webp",
+          "alt": "苏家年轻男子",
+          "caption": "苏家年轻男子"
+        },
+        {
+          "src": "assets/works/village-1981/6.webp",
+          "alt": "苏秋心",
+          "caption": "苏秋心"
+        },
+        {
+          "src": "assets/works/village-1981/7.webp",
+          "alt": "深山村旧屋",
+          "caption": "深山村旧屋"
+        },
+        {
+          "src": "assets/works/village-1981/8.webp",
+          "alt": "深山村土院",
+          "caption": "深山村土院"
+        },
+        {
+          "src": "assets/works/village-1981/9.webp",
+          "alt": "乡镇诊所",
+          "caption": "乡镇诊所"
+        },
+        {
+          "src": "assets/works/village-1981/10.webp",
+          "alt": "旧黑皮手提箱",
+          "caption": "旧黑皮手提箱"
+        },
+        {
+          "src": "assets/works/village-1981/11.webp",
+          "alt": "红花棉被与蓝布钱袋",
+          "caption": "红花棉被与蓝布钱袋"
+        }
+      ],
+      "episodes": [
+        {
+          "src": "assets/works/village-1981/ep1.mp4",
+          "poster": "assets/works/village-1981/ep1.webp",
+          "title": "第1集"
+        },
+        {
+          "src": "assets/works/village-1981/ep2.mp4",
+          "poster": "assets/works/village-1981/ep2.webp",
+          "title": "第2集"
+        },
+        {
+          "src": "assets/works/village-1981/ep3.mp4",
+          "poster": "assets/works/village-1981/ep3.webp",
+          "title": "第3集"
+        }
+      ],
+      "videoSrc": "assets/works/village-1981/ep1.mp4",
+      "poster": "assets/works/village-1981/ep1.webp",
+      "cover": "assets/works/village-1981/ep1.webp",
+      "duration": "03:10",
+      "aspectRatio": "9:16",
+      "processNote": "以下为根据三集成片整理的制作参考。",
+      "process": [
+        {
+          "title": "人物造型",
+          "description": "六组人物四宫格对照正侧脸、服装与身形，保留苏秋心用围巾蒙面的造型。"
+        },
+        {
+          "title": "环境与道具",
+          "description": "旧屋、土院和乡镇诊所串起三集故事，另以多角度图展示黑皮手提箱、红花棉被与蓝布钱袋。"
+        }
+      ],
+      "outcome": "三集竖屏短剧",
+      "placeholder": false
+    },
+    {
       "id": "bili-bv1xkpv6ve7w",
       "slug": "bili-bv1xkpv6ve7w",
       "title": "澄澈饮水机 TVC",
